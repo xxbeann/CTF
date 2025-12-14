@@ -10,7 +10,7 @@ sudo apt-get update -y
 # libssl-dev, libffi-dev: pwntools 설치 의존성
 # ruby: one_gadget 설치용
 echo "[+] Installing essential packages..."
-sudo apt-get install -y python3 python3-pip python3-dev git libssl-dev libffi-dev build-essential gdb gcc-multilib nasm curl ruby-full tmux
+sudo apt-get install -y python3 python3-pip python3-dev git libssl-dev libffi-dev build-essential gdb gcc-multilib nasm curl ruby-full tmux vim
 
 # 3. Python pip 업그레이드 및 Pwntools 설치
 echo "[+] Installing Pwntools & ROPgadget..."
